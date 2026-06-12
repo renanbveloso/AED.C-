@@ -27,6 +27,7 @@ int main()
 
                 printf("\n1) Quem foi o primeiro presidente do Brasil?\n");
                 printf("a) Getulio Vargas\nb) Dom Pedro I\nc) Deodoro da Fonseca\nd) Lula\n");
+                printf("Escolha uma alternativa: ");
                 scanf(" %c",&resposta);
                 if(resposta=='c'||resposta=='C')
                 {
@@ -40,6 +41,7 @@ int main()
 
                 printf("\n2) Em que ano o Brasil se tornou independente?\n");
                 printf("a) 1822\nb) 1889\nc) 1500\nd) 1808\n");
+                printf("Escolha uma alternativa: ");
                 scanf(" %c",&resposta);
                 if(resposta=='a'||resposta=='A')
                 {
@@ -53,6 +55,7 @@ int main()
 
                 printf("\n3) Em que ano comecou a Segunda Guerra Mundial?\n");
                 printf("a) 1914\nb) 1939\nc) 1945\nd) 1950\n");
+                printf("Escolha uma alternativa: ");
                 scanf(" %c",&resposta);
                 if(resposta=='b'||resposta=='B')
                 {
@@ -66,6 +69,7 @@ int main()
 
                 printf("\n4) Quem construiu as piramides de Gize?\n");
                 printf("a) Romanos\nb) Astecas\nc) Egipcios\nd) Gregos\n");
+                printf("Escolha uma alternativa: ");
                 scanf(" %c",&resposta);
                 if(resposta=='c'||resposta=='C')
                 {
@@ -79,6 +83,7 @@ int main()
 
                 printf("\n5) Quem descobriu o Brasil?\n");
                 printf("a) Cabral\nb) Colombo\nc) Tiradentes\nd) Vargas\n");
+                printf("Escolha uma alternativa: ");
                 scanf(" %c",&resposta);
                 if(resposta=='a'||resposta=='A')
                 {
@@ -92,6 +97,7 @@ int main()
 
                 printf("\n6) Qual era o nome da princesa que assinou a Lei Aurea?\n");
                 printf("a) Isabel\nb) Leopoldina\nc) Maria\nd) Ana\n");
+                printf("Escolha uma alternativa: ");
                 scanf(" %c",&resposta);
                 if(resposta=='a'||resposta=='A')
                 {
@@ -105,6 +111,7 @@ int main()
 
                 printf("\n7) Em que continente fica o Brasil?\n");
                 printf("a) Europa\nb) Asia\nc) America do Sul\nd) Africa\n");
+                printf("Escolha uma alternativa: ");
                 scanf(" %c",&resposta);
                 if(resposta=='c'||resposta=='C')
                 {
@@ -118,6 +125,7 @@ int main()
 
                 printf("\n8) Quem foi Tiradentes?\n");
                 printf("a) Militar\nb) Dentista\nc) Lider da Inconfidencia Mineira\nd) Imperador\n");
+                printf("Escolha uma alternativa: ");
                 scanf(" %c",&resposta);
                 if(resposta=='c'||resposta=='C')
                 {
@@ -131,6 +139,7 @@ int main()
 
                 printf("\n9) Qual imperador declarou a independencia do Brasil?\n");
                 printf("a) Dom Pedro I\nb) Dom Pedro II\nc) Deodoro\nd) Vargas\n");
+                printf("Escolha uma alternativa: ");
                 scanf(" %c",&resposta);
                 if(resposta=='a'||resposta=='A')
                 {
@@ -144,6 +153,7 @@ int main()
 
                 printf("\n10) Em qual seculo o Brasil foi descoberto?\n");
                 printf("a) XV\nb) XVI\nc) XVII\nd) XVIII\n");
+                printf("Escolha uma alternativa: ");
                 scanf(" %c",&resposta);
                 if(resposta=='b'||resposta=='B')
                 {
@@ -165,6 +175,7 @@ int main()
 
                 printf("\n1) Qual a capital do Brasil?\n");
                 printf("a) Goiania\nb) Sao Paulo\nc) Rio de Janeiro\nd) Brasilia\n");
+                printf("Escolha uma alternativa: ");
                 scanf(" %c",&resposta);
                 if(resposta=='d'||resposta=='D')
                 {
@@ -178,6 +189,7 @@ int main()
 
                 printf("\n2) Qual o maior oceano do mundo?\n");
                 printf("a) Atlantico\nb) Pacifico\nc) Indico\nd) Artico\n");
+                printf("Escolha uma alternativa: ");
                 scanf(" %c",&resposta);
                 if(resposta=='b'||resposta=='B')
                 {
@@ -191,6 +203,7 @@ int main()
 
                 printf("\n3) Qual o maior pais do mundo?\n");
                 printf("a) Brasil\nb) China\nc) Russia\nd) Canada\n");
+                printf("Escolha uma alternativa: ");
                 scanf(" %c",&resposta);
                 if(resposta=='c'||resposta=='C')
                 {
@@ -204,6 +217,7 @@ int main()
 
                 printf("\n4) Capital da Argentina?\n");
                 printf("a) Lima\nb) Santiago\nc) Montevideu\nd) Buenos Aires\n");
+                printf("Escolha uma alternativa: ");
                 scanf(" %c",&resposta);
                 if(resposta=='d'||resposta=='D')
                 {
@@ -217,6 +231,7 @@ int main()
 
                 printf("\n5) Em qual continente fica o Egito?\n");
                 printf("a) Europa\nb) Africa\nc) Asia\nd) Oceania\n");
+                printf("Escolha uma alternativa: ");
                 scanf(" %c",&resposta);
                 if(resposta=='b'||resposta=='B')
                 {
@@ -230,6 +245,7 @@ int main()
 
                 printf("\n6) Qual o maior rio do mundo em volume de agua?\n");
                 printf("a) Amazonas\nb) Nilo\nc) Parana\nd) Mississipi\n");
+                printf("Escolha uma alternativa: ");
                 scanf(" %c",&resposta);
                 if(resposta=='a'||resposta=='A')
                 {
@@ -243,6 +259,7 @@ int main()
 
                 printf("\n7) Qual e o menor continente?\n");
                 printf("a) Europa\nb) Africa\nc) Oceania\nd) Asia\n");
+                printf("Escolha uma alternativa: ");
                 scanf(" %c",&resposta);
                 if(resposta=='c'||resposta=='C')
                 {
@@ -256,6 +273,7 @@ int main()
 
                 printf("\n8) Qual e a capital de Goias?\n");
                 printf("a) Anapolis\nb) Goiania\nc) Brasilia\nd) Rio Verde\n");
+                printf("Escolha uma alternativa: ");
                 scanf(" %c",&resposta);
                 if(resposta=='b'||resposta=='B')
                 {
@@ -269,6 +287,7 @@ int main()
 
                 printf("\n9) Qual pais tem formato de bota?\n");
                 printf("a) Espanha\nb) Italia\nc) Portugal\nd) Grecia\n");
+                printf("Escolha uma alternativa: ");
                 scanf(" %c",&resposta);
                 if(resposta=='b'||resposta=='B')
                 {
@@ -282,6 +301,7 @@ int main()
 
                 printf("\n10) Qual e o maior deserto do mundo?\n");
                 printf("a) Saara\nb) Atacama\nc) Gobi\nd) Kalahari\n");
+                printf("Escolha uma alternativa: ");
                 scanf(" %c",&resposta);
                 if(resposta=='a'||resposta=='A')
                 {
@@ -303,6 +323,7 @@ int main()
 
                 printf("\n1) Quanto e 10 + 5?\n");
                 printf("a)12\nb)15\nc)18\nd)20\n");
+                printf("Escolha uma alternativa: ");
                 scanf(" %c",&resposta);
                 if(resposta=='b'||resposta=='B')
                 {
@@ -316,6 +337,7 @@ int main()
 
                 printf("\n2) Quanto e 20 - 8?\n");
                 printf("a)12\nb)10\nc)15\nd)18\n");
+                printf("Escolha uma alternativa: ");
                 scanf(" %c",&resposta);
                 if(resposta=='a'||resposta=='A')
                 {
@@ -329,6 +351,7 @@ int main()
 
                 printf("\n3) Quanto e 6 x 7?\n");
                 printf("a)36\nb)42\nc)48\nd)54\n");
+                printf("Escolha uma alternativa: ");
                 scanf(" %c",&resposta);
                 if(resposta=='b'||resposta=='B')
                 {
@@ -342,6 +365,7 @@ int main()
 
                 printf("\n4) Quanto e 81 / 9?\n");
                 printf("a)8\nb)9\nc)10\nd)11\n");
+                printf("Escolha uma alternativa: ");
                 scanf(" %c",&resposta);
                 if(resposta=='b'||resposta=='B')
                 {
@@ -355,6 +379,7 @@ int main()
 
                 printf("\n5) Quanto e 50 + 25?\n");
                 printf("a)65\nb)70\nc)75\nd)80\n");
+                printf("Escolha uma alternativa: ");
                 scanf(" %c",&resposta);
                 if(resposta=='c'||resposta=='C')
                 {
@@ -368,6 +393,7 @@ int main()
 
                 printf("\n6) Quanto e 100 - 35?\n");
                 printf("a)65\nb)60\nc)55\nd)70\n");
+                printf("Escolha uma alternativa: ");
                 scanf(" %c",&resposta);
                 if(resposta=='a'||resposta=='A')
                 {
@@ -381,6 +407,7 @@ int main()
 
                 printf("\n7) Quanto e 9 x 9?\n");
                 printf("a)72\nb)81\nc)90\nd)99\n");
+                printf("Escolha uma alternativa: ");
                 scanf(" %c",&resposta);
                 if(resposta=='b'||resposta=='B')
                 {
@@ -394,6 +421,7 @@ int main()
 
                 printf("\n8) Quanto e 64 / 8?\n");
                 printf("a)6\nb)7\nc)8\nd)9\n");
+                printf("Escolha uma alternativa: ");
                 scanf(" %c",&resposta);
                 if(resposta=='c'||resposta=='C')
                 {
@@ -407,6 +435,7 @@ int main()
 
                 printf("\n9) Quanto e 15 + 15?\n");
                 printf("a)25\nb)30\nc)35\nd)40\n");
+                printf("Escolha uma alternativa: ");
                 scanf(" %c",&resposta);
                 if(resposta=='b'||resposta=='B')
                 {
@@ -420,6 +449,7 @@ int main()
 
                 printf("\n10) Quanto e 90 - 40?\n");
                 printf("a)40\nb)45\nc)50\nd)55\n");
+                printf("Escolha uma alternativa: ");
                 scanf(" %c",&resposta);
                 if(resposta=='c'||resposta=='C')
                 {
